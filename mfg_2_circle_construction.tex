@@ -289,6 +289,72 @@ $\mathcal{S}(\overline{P}) = \mathcal{S}_{\mathrm{s}}(P) - \mathcal{S}_{\mathrm{
 of Document~0 give $\mathcal{S}(P) = \mathcal{S}(\overline{P})$.
 \end{qabox}
 
+\subsection{Correspondence between acute and obtuse triangles}
+
+\paragraph{Definition.}
+Let $ABC$ be a triangle whose angles $B$ and~$C$ are acute, as is every
+triangle of the study domain, and let~$H$ be its orthocentre. We write
+\[
+\Phi(ABC) = HBC
+\]
+for the triangle obtained by replacing the vertex~$A$ by~$H$. This
+definition involves no construction.
+
+\paragraph{Angles of $HBC$.}
+Since the angles $C$ and~$B$ are acute, the feet of the altitudes from~$B$
+and from~$C$ lie on the rays $[CA)$ and~$[BA)$. The rays from~$B$ and
+from~$C$ carrying these altitudes are therefore on the same side of~$(BC)$
+as~$A$, and make with~$[BC]$ the angles $\pi/2 - C$ at~$B$ and $\pi/2 - B$
+at~$C$, by the right triangles formed with the feet. These two angles add up
+to $\pi - (B + C) = A < \pi$: the two rays meet, at~$H$, and the angle at~$H$
+of the triangle~$HBC$ is $\pi - (\pi/2 - C) - (\pi/2 - B) = B + C = \pi - A$.
+The angles of~$HBC$, in
+the order of the vertices $H$, $B$, $C$, are therefore
+\[
+(\pi - A,\ \pi/2 - C,\ \pi/2 - B).
+\]
+
+\paragraph{Properties.}
+\begin{enumerate}
+\item We have $\pi - A > \pi/2$ if and only if $A < \pi/2$: if $ABC$ is
+acute, $HBC$ is obtuse at~$H$, and if $ABC$ is obtuse at~$A$, $HBC$ is acute.
+If $ABC$ is right-angled at~$A$, then $H = A$ and $HBC = ABC$.
+\item The angles of~$HBC$ at $B$ and~$C$ are acute, so $\Phi(HBC)$ is
+defined. Since $(AH) \perp (BC)$, $(BA) \perp (CH)$ and $(CA) \perp (BH)$,
+the point~$A$ is the orthocentre of~$HBC$, and $\Phi(HBC) = ABC$: $\Phi$ is an
+involution.
+\item The angles of $HBC$ satisfy
+$\lvert \sin 2(\pi - A) \rvert = \lvert \sin 2A \rvert$,
+$\lvert \sin (\pi - 2C) \rvert = \lvert \sin 2C \rvert$ and
+$\lvert \sin (\pi - 2B) \rvert = \lvert \sin 2B \rvert$. By the previous
+subsection, $\mathcal{S}$ does not depend on the order of the angles, so
+\[
+\boxed{\;\mathcal{S}\bigl(\Phi(T),\lambda\bigr) = \mathcal{S}(T,\lambda)\;}
+\]
+for every triangle~$T$ of the study domain and every $\lambda > 1$.
+\end{enumerate}
+
+\paragraph{Position in the study domain.}
+The largest angle of~$HBC$ is not always the one at~$H$. For $HBC$ to lie in
+the study domain as it is named, we need $\pi - A \ge \pi/2 - C$ and
+$\pi - A \ge \pi/2 - B$, that is $A - C \le \pi/2$ and $A - B \le \pi/2$.
+These conditions hold if $ABC$ is acute. If $ABC$ is obtuse, they may fail:
+for $ABC = (170^\circ, 5^\circ, 5^\circ)$, we get
+$HBC = (10^\circ, 85^\circ, 85^\circ)$. The vertices of~$HBC$ must then be
+renamed to place it in the study domain, which does not change the value
+of~$\mathcal{S}$.
+
+\paragraph{Consequence.}
+Every value taken by~$\mathcal{S}$ on an obtuse triangle is taken on an acute
+triangle, and conversely: $\mathcal{S}$ does not distinguish an acute
+triangle from its obtuse counterpart. For instance, the equilateral triangle
+corresponds to the triangle $(2\pi/3, \pi/6, \pi/6)$.
+
+The equality $\mathcal{S} \circ \Phi = \mathcal{S}$ is specific to the
+circular construction: it does not hold for an arbitrary construction, nor
+even for the limit of every construction as $\lambda \to +\infty$
+(Document~4).
+
 \subsection{Dependence on \texorpdfstring{$\lambda$}{lambda}}
 
 \begin{inprogress}

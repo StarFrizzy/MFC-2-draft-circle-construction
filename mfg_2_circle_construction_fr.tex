@@ -288,6 +288,75 @@ $\mathcal{S}(\overline{P}) = \mathcal{S}_{\mathrm{s}}(P) - \mathcal{S}_{\mathrm{
 du document~0 donnent $\mathcal{S}(P) = \mathcal{S}(\overline{P})$.
 \end{qabox}
 
+\subsection{Correspondance entre triangles aigus et obtus}
+
+\paragraph{Définition.}
+Soit $ABC$ un triangle dont les angles $B$ et~$C$ sont aigus, ce qui est le
+cas de tout triangle du domaine d'étude, et soit~$H$ son orthocentre. On
+note
+\[
+\Phi(ABC) = HBC
+\]
+le triangle obtenu en remplaçant le sommet~$A$ par~$H$. Cette définition ne
+fait intervenir aucune construction.
+
+\paragraph{Angles de $HBC$.}
+Les angles $C$ et~$B$ étant aigus, les pieds des hauteurs issues de~$B$ et
+de~$C$ sont sur les demi-droites $[CA)$ et~$[BA)$. Les demi-droites issues
+de~$B$ et de~$C$ qui portent ces hauteurs sont donc du même côté de~$(BC)$
+que~$A$, et font avec~$[BC]$ les angles $\pi/2 - C$ en~$B$ et $\pi/2 - B$
+en~$C$, d'après les triangles rectangles formés avec les pieds. La somme de
+ces deux angles vaut $\pi - (B + C) = A < \pi$~: les deux demi-droites se
+coupent, en~$H$, et l'angle en~$H$ du triangle~$HBC$ vaut
+$\pi - (\pi/2 - C) - (\pi/2 - B) = B + C = \pi - A$. Les angles
+de~$HBC$, dans l'ordre des sommets $H$, $B$, $C$, sont donc
+\[
+(\pi - A,\ \pi/2 - C,\ \pi/2 - B).
+\]
+
+\paragraph{Propriétés.}
+\begin{enumerate}
+\item On a $\pi - A > \pi/2$ si et seulement si $A < \pi/2$~: si $ABC$ est
+aigu, $HBC$ est obtus en~$H$, et si $ABC$ est obtus en~$A$, $HBC$ est aigu.
+Si $ABC$ est rectangle en~$A$, alors $H = A$ et $HBC = ABC$.
+\item Les angles en $B$ et en~$C$ de~$HBC$ sont aigus, donc $\Phi(HBC)$ est
+défini. Comme $(AH) \perp (BC)$, $(BA) \perp (CH)$ et $(CA) \perp (BH)$, le
+point~$A$ est l'orthocentre de~$HBC$, et $\Phi(HBC) = ABC$~: $\Phi$ est une
+involution.
+\item Les angles de $HBC$ vérifient
+$\lvert \sin 2(\pi - A) \rvert = \lvert \sin 2A \rvert$,
+$\lvert \sin (\pi - 2C) \rvert = \lvert \sin 2C \rvert$ et
+$\lvert \sin (\pi - 2B) \rvert = \lvert \sin 2B \rvert$. D'après la
+sous-section précédente, $\mathcal{S}$ ne dépend pas de l'ordre des angles,
+donc
+\[
+\boxed{\;\mathcal{S}\bigl(\Phi(T),\lambda\bigr) = \mathcal{S}(T,\lambda)\;}
+\]
+pour tout triangle~$T$ du domaine d'étude et tout $\lambda > 1$.
+\end{enumerate}
+
+\paragraph{Position dans le domaine d'étude.}
+Le plus grand angle de~$HBC$ n'est pas toujours celui de~$H$. Pour que $HBC$
+soit dans le domaine d'étude tel qu'il est nommé, il faut
+$\pi - A \ge \pi/2 - C$ et $\pi - A \ge \pi/2 - B$, c'est-à-dire
+$A - C \le \pi/2$ et $A - B \le \pi/2$. Ces conditions sont vérifiées si
+$ABC$ est aigu. Si $ABC$ est obtus, elles peuvent ne pas l'être~: pour
+$ABC = (170^\circ, 5^\circ, 5^\circ)$, on obtient
+$HBC = (10^\circ, 85^\circ, 85^\circ)$. Il faut alors renommer les sommets
+de~$HBC$ pour le placer dans le domaine d'étude, ce qui ne change pas la
+valeur de~$\mathcal{S}$.
+
+\paragraph{Conséquence.}
+Toute valeur prise par~$\mathcal{S}$ sur un triangle obtus est prise sur un
+triangle aigu, et inversement~: $\mathcal{S}$ ne distingue pas un triangle
+aigu de son correspondant obtus. Par exemple, le triangle équilatéral a pour
+correspondant le triangle $(2\pi/3, \pi/6, \pi/6)$.
+
+L'égalité $\mathcal{S} \circ \Phi = \mathcal{S}$ est propre à la construction
+circulaire~: elle n'est pas vraie pour une construction quelconque, ni même
+pour la limite de toute construction quand $\lambda \to +\infty$
+(document~4).
+
 \subsection{Dépendance en \texorpdfstring{$\lambda$}{lambda}}
 
 \begin{inprogress}
