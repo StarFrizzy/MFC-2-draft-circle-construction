@@ -357,9 +357,49 @@ even for the limit of every construction as $\lambda \to +\infty$
 
 \subsection{Dependence on \texorpdfstring{$\lambda$}{lambda}}
 
-\begin{inprogress}
-To be written.
-\end{inprogress}
+We write
+\[
+\sigma(T) = \lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert ,
+\qquad\text{so that}\qquad
+\mathcal{S}(T,\lambda) = \frac{\sigma(T)}{2\pi(\lambda + 1)} .
+\]
+The parameter~$\lambda$ enters only through the factor $1/(\lambda + 1)$,
+which does not depend on the triangle. The following properties result.
+
+\begin{enumerate}
+\item \emph{Ratios.} For two triangles $T$ and~$T'$ with
+$\sigma(T') \neq 0$, the ratio
+$\mathcal{S}(T,\lambda)/\mathcal{S}(T',\lambda) = \sigma(T)/\sigma(T')$ does
+not depend on~$\lambda$. The critical points, maxima and level curves of
+$T \mapsto \mathcal{S}(T,\lambda)$ are those of~$\sigma$, for every
+$\lambda > 1$; they are studied on~$\sigma$ in what follows.
+\item \emph{Variation in~$\lambda$.} For a fixed triangle~$T$,
+\[
+\frac{\partial \mathcal{S}}{\partial \lambda}(T,\lambda)
+= -\,\frac{\sigma(T)}{2\pi(\lambda + 1)^2} ,
+\]
+so $\lambda \mapsto \mathcal{S}(T,\lambda)$ is strictly decreasing on
+$\left]1,+\infty\right[$ if $\sigma(T) > 0$, and identically zero if
+$\sigma(T) = 0$.
+\item \emph{Limit at $\lambda = 1$.} For $\lambda = 1$, the crown and the
+radial area vanish, and $\mathcal{S}$ is not defined by the ratio. The
+expression above nevertheless has a limit:
+\[
+\lim_{\lambda \to 1^+} \mathcal{S}(T,\lambda) = \frac{\sigma(T)}{4\pi} .
+\]
+\item \emph{Behaviour as $\lambda \to +\infty$.} We have
+$\mathcal{S}(T,\lambda) \to 0$, and
+\[
+\lim_{\lambda \to +\infty} \lambda\, \mathcal{S}(T,\lambda) = \frac{\sigma(T)}{2\pi} ,
+\]
+the limit used as a reference in Document~4.
+\end{enumerate}
+
+For every triangle and every $\lambda > 1$, we therefore have
+\[
+0 \le \mathcal{S}(T,\lambda) \le \frac{\sigma(T)}{4\pi} ,
+\]
+the second inequality being strict if $\sigma(T) > 0$.
 
 \subsection{Regularity}
 

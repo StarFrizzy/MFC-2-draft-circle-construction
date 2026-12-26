@@ -359,9 +359,49 @@ pour la limite de toute construction quand $\lambda \to +\infty$
 
 \subsection{Dépendance en \texorpdfstring{$\lambda$}{lambda}}
 
-\begin{inprogress}
-À rédiger.
-\end{inprogress}
+On note
+\[
+\sigma(T) = \lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert ,
+\qquad\text{de sorte que}\qquad
+\mathcal{S}(T,\lambda) = \frac{\sigma(T)}{2\pi(\lambda + 1)} .
+\]
+Le paramètre~$\lambda$ n'intervient que par le facteur $1/(\lambda + 1)$, qui
+ne dépend pas du triangle. Il en résulte les propriétés suivantes.
+
+\begin{enumerate}
+\item \emph{Rapports.} Pour deux triangles $T$ et~$T'$ avec
+$\sigma(T') \neq 0$, le rapport
+$\mathcal{S}(T,\lambda)/\mathcal{S}(T',\lambda) = \sigma(T)/\sigma(T')$ ne
+dépend pas de~$\lambda$. Les points critiques, les maxima et les courbes de
+niveau de $T \mapsto \mathcal{S}(T,\lambda)$ sont ceux de~$\sigma$, pour tout
+$\lambda > 1$~; ils sont étudiés sur~$\sigma$ dans la suite.
+\item \emph{Variation en~$\lambda$.} Pour un triangle~$T$ fixé,
+\[
+\frac{\partial \mathcal{S}}{\partial \lambda}(T,\lambda)
+= -\,\frac{\sigma(T)}{2\pi(\lambda + 1)^2} ,
+\]
+donc $\lambda \mapsto \mathcal{S}(T,\lambda)$ est strictement décroissante
+sur $\left]1,+\infty\right[$ si $\sigma(T) > 0$, et identiquement nulle si
+$\sigma(T) = 0$.
+\item \emph{Limite en $\lambda = 1$.} Pour $\lambda = 1$, la couronne et
+l'aire radiale sont nulles, et $\mathcal{S}$ n'est pas définie par le
+rapport. L'expression ci-dessus a pourtant une limite~:
+\[
+\lim_{\lambda \to 1^+} \mathcal{S}(T,\lambda) = \frac{\sigma(T)}{4\pi} .
+\]
+\item \emph{Comportement quand $\lambda \to +\infty$.} On a
+$\mathcal{S}(T,\lambda) \to 0$, et
+\[
+\lim_{\lambda \to +\infty} \lambda\, \mathcal{S}(T,\lambda) = \frac{\sigma(T)}{2\pi} ,
+\]
+la limite qui sert de référence au document~4.
+\end{enumerate}
+
+Pour tout triangle et tout $\lambda > 1$, on a donc
+\[
+0 \le \mathcal{S}(T,\lambda) \le \frac{\sigma(T)}{4\pi} ,
+\]
+la seconde inégalité étant stricte si $\sigma(T) > 0$.
 
 \subsection{Régularité}
 
