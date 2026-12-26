@@ -359,49 +359,47 @@ pour la limite de toute construction quand $\lambda \to +\infty$
 
 \subsection{Dépendance en \texorpdfstring{$\lambda$}{lambda}}
 
-On note
+D'après la sous-section~1.3,
 \[
-\sigma(T) = \lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert ,
-\qquad\text{de sorte que}\qquad
-\mathcal{S}(T,\lambda) = \frac{\sigma(T)}{2\pi(\lambda + 1)} .
+\pi(\lambda + 1)\, \mathcal{S}(T,\lambda)
+= \tfrac{1}{2}\bigl(\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert\bigr)
 \]
-Le paramètre~$\lambda$ n'intervient que par le facteur $1/(\lambda + 1)$, qui
-ne dépend pas du triangle. Il en résulte les propriétés suivantes.
+ne dépend pas de~$\lambda$~: le paramètre n'intervient que par le facteur
+$1/\bigl(\pi(\lambda + 1)\bigr)$, qui ne dépend pas du triangle. Il en
+résulte les propriétés suivantes.
 
 \begin{enumerate}
 \item \emph{Rapports.} Pour deux triangles $T$ et~$T'$ avec
-$\sigma(T') \neq 0$, le rapport
-$\mathcal{S}(T,\lambda)/\mathcal{S}(T',\lambda) = \sigma(T)/\sigma(T')$ ne
-dépend pas de~$\lambda$. Les points critiques, les maxima et les courbes de
-niveau de $T \mapsto \mathcal{S}(T,\lambda)$ sont ceux de~$\sigma$, pour tout
-$\lambda > 1$~; ils sont étudiés sur~$\sigma$ dans la suite.
+$\mathcal{S}(T',\lambda) \neq 0$, le rapport
+$\mathcal{S}(T,\lambda)/\mathcal{S}(T',\lambda)$ ne dépend pas de~$\lambda$.
+Les points critiques, les maxima et les courbes de niveau de
+$T \mapsto \mathcal{S}(T,\lambda)$ sont ceux de
+$T \mapsto \pi(\lambda + 1)\, \mathcal{S}(T,\lambda)$, pour tout
+$\lambda > 1$~; ils sont étudiés sur $\pi(\lambda + 1)\, \mathcal{S}$ dans la
+suite.
 \item \emph{Variation en~$\lambda$.} Pour un triangle~$T$ fixé,
 \[
 \frac{\partial \mathcal{S}}{\partial \lambda}(T,\lambda)
-= -\,\frac{\sigma(T)}{2\pi(\lambda + 1)^2} ,
+= -\,\frac{\pi(\lambda + 1)\, \mathcal{S}(T,\lambda)}{\pi(\lambda + 1)^2} ,
 \]
 donc $\lambda \mapsto \mathcal{S}(T,\lambda)$ est strictement décroissante
-sur $\left]1,+\infty\right[$ si $\sigma(T) > 0$, et identiquement nulle si
-$\sigma(T) = 0$.
+sur $\left]1,+\infty\right[$ si $\pi(\lambda + 1)\, \mathcal{S}(T,\lambda) > 0$,
+et identiquement nulle sinon.
 \item \emph{Limite en $\lambda = 1$.} Pour $\lambda = 1$, la couronne et
 l'aire radiale sont nulles, et $\mathcal{S}$ n'est pas définie par le
-rapport. L'expression ci-dessus a pourtant une limite~:
+rapport. L'expression a pourtant une limite~:
 \[
-\lim_{\lambda \to 1^+} \mathcal{S}(T,\lambda) = \frac{\sigma(T)}{4\pi} .
+\lim_{\lambda \to 1^+} \mathcal{S}(T,\lambda)
+= \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}{4\pi} .
 \]
 \item \emph{Comportement quand $\lambda \to +\infty$.} On a
 $\mathcal{S}(T,\lambda) \to 0$, et
 \[
-\lim_{\lambda \to +\infty} \lambda\, \mathcal{S}(T,\lambda) = \frac{\sigma(T)}{2\pi} ,
+\lim_{\lambda \to +\infty} \lambda\, \mathcal{S}(T,\lambda)
+= \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}{2\pi} ,
 \]
 la limite qui sert de référence au document~4.
 \end{enumerate}
-
-Pour tout triangle et tout $\lambda > 1$, on a donc
-\[
-0 \le \mathcal{S}(T,\lambda) \le \frac{\sigma(T)}{4\pi} ,
-\]
-la seconde inégalité étant stricte si $\sigma(T) > 0$.
 
 \subsection{Régularité}
 
