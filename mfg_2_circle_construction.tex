@@ -461,7 +461,17 @@ fold along the right triangles (Figure~\ref{fig:S-fold}).
 Since $-1 - \cos 2C \le 0 \le 1 - \cos 2C$, the restriction of
 $\pi(\lambda + 1)\,\mathcal{S}$ to a line $B = \text{constant}$ has a local
 minimum at $A = \pi/2$: along each of these lines, the right triangle is a
-local minimum.
+local minimum. On the whole study domain, the restriction to the line
+$B = B_0$, with $B_0 \in \left]0, \pi/2\right[$, is defined for
+$\max\bigl(B_0, (\pi - B_0)/2\bigr) \le A \le \pi - B_0$, and, since
+$\sin C = \sin(A + B_0)$ and $\cos C = -\cos(A + B_0)$,
+\[
+\pi(\lambda + 1)\,\mathcal{S}(A, B_0) =
+\begin{cases}
+2 \sin A \,\sin B_0 \,\sin(A + B_0) & \text{if } A \le \pi/2,\\[2pt]
+-2 \sin A \,\cos B_0 \,\cos(A + B_0) & \text{if } A \ge \pi/2.
+\end{cases}
+\]
 
 \begin{figure}[H]
 \centering
@@ -578,11 +588,16 @@ extreme directions. Since the angles $B$ and~$C$ stay in $[0,\pi/2]$,
 \[
 \pi(\lambda + 1)\,\mathcal{S} =
 \begin{cases}
-2 \sin A \sin B \sin C & \text{if } 0 \le r \le r_\perp,\\[2pt]
-2 \sin A \cos B \cos C & \text{if } r_\perp \le r \le r_{\max},
+2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
+  \sin\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
+  \sin\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
+& \text{if } 0 \le r \le r_\perp,\\[4pt]
+2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
+& \text{if } r_\perp \le r \le r_{\max}.
 \end{cases}
-\]
-with the angles above. Near the equilateral triangle,
+\] Near the equilateral triangle,
 \[
 \pi(\lambda + 1)\,\mathcal{S}
 = \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3):
@@ -605,10 +620,21 @@ negative in every direction (Figure~\ref{fig:S-rays-equilateral}).
 
 \paragraph{Rays from the origin.}
 The rays from the point $(A,B) = (0,0)$, which corresponds to the degenerate
-triangle $(0, 0, \pi)$, are made of the triangles with a fixed ratio $B/A$. A
-permutation of the angles maps them to the rays from the vertex $A = \pi$,
-and $\mathcal{S}$ does not depend on the order of the angles: they give the
-same profiles.
+triangle $(0, 0, \pi)$, are made of the triangles $(A,\ tA,\ \pi - (1 + t)A)$
+with a fixed ratio $B/A = t$. In the study domain, $t \in [0,1]$ and
+$\pi/(2 + t) \le A \le \pi/(1 + t)$, and
+\[
+\pi(\lambda + 1)\,\mathcal{S} =
+\begin{cases}
+2 \sin A \,\sin(tA) \,\sin\bigl((1 + t)A\bigr) & \text{if } A \le \pi/2,\\[2pt]
+-2 \sin A \,\cos(tA) \,\cos\bigl((1 + t)A\bigr) & \text{if } A \ge \pi/2.
+\end{cases}
+\]
+Exchanging the names $A$ and~$C$ maps the triangle
+$(A,\ tA,\ \pi - (1 + t)A)$ to the triangle $(\pi - u,\ tA,\ A)$ with
+$u = (1 + t)A$, which lies on the ray of ratio $B/C = t$ from the vertex
+$A = \pi$; since $\mathcal{S}$ does not depend on the order of the angles,
+the two triangles have the same value.
 
 \subsection{Critical points and local maxima}
 

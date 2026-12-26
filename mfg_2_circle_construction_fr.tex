@@ -465,7 +465,17 @@ graphe présente donc un pli le long des triangles rectangles
 Comme $-1 - \cos 2C \le 0 \le 1 - \cos 2C$, la restriction de
 $\pi(\lambda + 1)\,\mathcal{S}$ à une droite $B = \text{constante}$ a un
 minimum local en $A = \pi/2$~: le long de chacune de ces droites, le
-triangle rectangle est un minimum local.
+triangle rectangle est un minimum local. Sur tout le domaine d'étude, la
+restriction à la droite $B = B_0$, avec $B_0 \in \left]0, \pi/2\right[$, est
+définie pour $\max\bigl(B_0, (\pi - B_0)/2\bigr) \le A \le \pi - B_0$, et,
+comme $\sin C = \sin(A + B_0)$ et $\cos C = -\cos(A + B_0)$,
+\[
+\pi(\lambda + 1)\,\mathcal{S}(A, B_0) =
+\begin{cases}
+2 \sin A \,\sin B_0 \,\sin(A + B_0) & \text{si } A \le \pi/2,\\[2pt]
+-2 \sin A \,\cos B_0 \,\cos(A + B_0) & \text{si } A \ge \pi/2.
+\end{cases}
+\]
 
 \begin{figure}[H]
 \centering
@@ -583,11 +593,16 @@ a
 \[
 \pi(\lambda + 1)\,\mathcal{S} =
 \begin{cases}
-2 \sin A \sin B \sin C & \text{si } 0 \le r \le r_\perp,\\[2pt]
-2 \sin A \cos B \cos C & \text{si } r_\perp \le r \le r_{\max},
+2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
+  \sin\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
+  \sin\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
+& \text{si } 0 \le r \le r_\perp,\\[4pt]
+2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
+& \text{si } r_\perp \le r \le r_{\max}.
 \end{cases}
-\]
-avec les angles ci-dessus. Au voisinage du triangle équilatéral,
+\] Au voisinage du triangle équilatéral,
 \[
 \pi(\lambda + 1)\,\mathcal{S}
 = \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3)~:
@@ -610,10 +625,20 @@ négatif dans toutes les directions (figure~\ref{fig:S-rays-equilateral}).
 
 \paragraph{Rayons issus de l'origine.}
 Les rayons issus du point $(A,B) = (0,0)$, qui correspond au triangle
-dégénéré $(0, 0, \pi)$, sont formés des triangles de rapport $B/A$ fixé. Une
-permutation des angles les envoie sur les rayons issus du sommet $A = \pi$,
-et $\mathcal{S}$ ne dépend pas de l'ordre des angles~: ils donnent les mêmes
-profils.
+dégénéré $(0, 0, \pi)$, sont formés des triangles $(A,\ tA,\ \pi - (1 + t)A)$
+de rapport $B/A = t$ fixé. Dans le domaine d'étude, $t \in [0,1]$ et
+$\pi/(2 + t) \le A \le \pi/(1 + t)$, et
+\[
+\pi(\lambda + 1)\,\mathcal{S} =
+\begin{cases}
+2 \sin A \,\sin(tA) \,\sin\bigl((1 + t)A\bigr) & \text{si } A \le \pi/2,\\[2pt]
+-2 \sin A \,\cos(tA) \,\cos\bigl((1 + t)A\bigr) & \text{si } A \ge \pi/2.
+\end{cases}
+\]
+L'échange des noms $A$ et~$C$ envoie le triangle $(A,\ tA,\ \pi - (1 + t)A)$
+sur le triangle $(\pi - u,\ tA,\ A)$ avec $u = (1 + t)A$, qui est sur le
+rayon de rapport $B/C = t$ issu du sommet $A = \pi$~; comme $\mathcal{S}$ ne
+dépend pas de l'ordre des angles, les deux triangles ont la même valeur.
 
 \subsection{Points critiques et maxima locaux}
 
