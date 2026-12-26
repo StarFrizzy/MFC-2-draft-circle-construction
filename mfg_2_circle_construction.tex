@@ -401,9 +401,71 @@ the limit used as a reference in Document~4.
 
 \subsection{Regularity}
 
-\begin{inprogress}
-To be written.
-\end{inprogress}
+In this subsection, $\pi(\lambda + 1)\,\mathcal{S}$ is viewed as a function
+of the angles $(A,B)$ on the domain~$\mathcal{D}$, with $C = \pi - A - B$.
+Since $\sin 2C = -\sin 2(A + B)$,
+\[
+\pi(\lambda + 1)\,\mathcal{S}(A,B)
+= \tfrac{1}{2}\bigl(\lvert \sin 2A \rvert + \lvert \sin 2B \rvert
++ \lvert \sin 2(A + B) \rvert\bigr).
+\]
+
+\paragraph{Continuity.}
+It is a sum of continuous functions: $\pi(\lambda + 1)\,\mathcal{S}$ is
+continuous on the whole of~$\mathcal{D}$, boundary included.
+
+\paragraph{Regularity away from right triangles.}
+For a non-degenerate triangle, the angles lie in $\left]0,\pi\right[$, and
+$\sin 2X = 0$ with $X \in \left]0,\pi\right[$ is equivalent to $X = \pi/2$.
+Away from the three lines $A = \pi/2$, $B = \pi/2$ and $C = \pi/2$, each sine
+therefore keeps a constant sign near each point, the absolute values can be
+removed there, and $\pi(\lambda + 1)\,\mathcal{S}$ is of class~$C^\infty$ in
+the interior of~$\mathcal{D}$ minus these lines. In the study domain, where
+$A$ is the largest angle, only the line $A = \pi/2$ crosses the interior; by
+Subsection~1.3,
+\[
+\pi(\lambda + 1)\,\mathcal{S} = 2\sin A \sin B \sin C
+\quad\text{if } A \le \pi/2,
+\qquad
+\pi(\lambda + 1)\,\mathcal{S} = 2\sin A \cos B \cos C
+\quad\text{if } A \ge \pi/2 .
+\]
+
+\paragraph{The fold along right triangles.}
+Near a point of the line $A = \pi/2$ interior to the study domain,
+$\sin 2B > 0$ and $\sin 2C > 0$, so
+\[
+\pi(\lambda + 1)\,\mathcal{S}(A,B)
+= \tfrac{1}{2}\bigl(\varepsilon \sin 2A + \sin 2B - \sin 2(A + B)\bigr),
+\]
+with $\varepsilon = 1$ if $A \le \pi/2$ and $\varepsilon = -1$ if
+$A \ge \pi/2$. The difference between the two expressions is $-\sin 2A$,
+which vanishes on the line: the two pieces join continuously, and on the line
+$\pi(\lambda + 1)\,\mathcal{S}(\pi/2, B) = \sin 2B$.
+
+The partial derivative in~$A$, with $B$ fixed, is
+$\varepsilon \cos 2A - \cos 2(A + B)$. At $A = \pi/2$, where
+$\cos 2A = -1$ and $\cos 2(A + B) = \cos 2C$, its left and right limits are
+\[
+\partial_A^-\bigl(\pi(\lambda + 1)\,\mathcal{S}\bigr) = -1 - \cos 2C ,
+\qquad
+\partial_A^+\bigl(\pi(\lambda + 1)\,\mathcal{S}\bigr) = 1 - \cos 2C ,
+\]
+with $C = \pi/2 - B$. The jump equals~$2$ at every point of the line: the
+function is differentiable at no point of the line $A = \pi/2$. The gradient
+jumps by the vector $(2,0)$, normal to the line, while the restriction to the
+line, $B \mapsto \sin 2B$, is of class~$C^\infty$. The graph therefore has a
+fold along the right triangles.
+
+Since $-1 - \cos 2C \le 0 \le 1 - \cos 2C$, the restriction of
+$\pi(\lambda + 1)\,\mathcal{S}$ to a line $B = \text{constant}$ has a local
+minimum at $A = \pi/2$: along each of these lines, the right triangle is a
+local minimum.
+
+The partial derivatives remain bounded on~$\mathcal{D}$ minus the three
+lines: $\pi(\lambda + 1)\,\mathcal{S}$ is Lipschitz on~$\mathcal{D}$. The
+behaviour at the boundary of the domain, made of degenerate triangles, is
+studied with the particular sections (Subsection~2.5).
 
 \subsection{Particular sections}
 

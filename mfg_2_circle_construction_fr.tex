@@ -403,9 +403,72 @@ la limite qui sert de référence au document~4.
 
 \subsection{Régularité}
 
-\begin{inprogress}
-À rédiger.
-\end{inprogress}
+Dans cette sous-section, $\pi(\lambda + 1)\,\mathcal{S}$ est vue comme une
+fonction des angles $(A,B)$ sur le domaine~$\mathcal{D}$, avec
+$C = \pi - A - B$. Comme $\sin 2C = -\sin 2(A + B)$,
+\[
+\pi(\lambda + 1)\,\mathcal{S}(A,B)
+= \tfrac{1}{2}\bigl(\lvert \sin 2A \rvert + \lvert \sin 2B \rvert
++ \lvert \sin 2(A + B) \rvert\bigr).
+\]
+
+\paragraph{Continuité.}
+C'est une somme de fonctions continues~: $\pi(\lambda + 1)\,\mathcal{S}$ est
+continue sur tout~$\mathcal{D}$, bord compris.
+
+\paragraph{Régularité hors des triangles rectangles.}
+Pour un triangle non dégénéré, les angles sont dans $\left]0,\pi\right[$, et
+$\sin 2X = 0$ avec $X \in \left]0,\pi\right[$ équivaut à $X = \pi/2$. Hors
+des trois droites $A = \pi/2$, $B = \pi/2$ et $C = \pi/2$, chaque sinus garde
+donc un signe constant au voisinage de chaque point, les valeurs absolues
+peuvent y être retirées, et $\pi(\lambda + 1)\,\mathcal{S}$ est de
+classe~$C^\infty$ à l'intérieur de~$\mathcal{D}$ privé de ces droites. Dans le
+domaine d'étude, où $A$ est le plus grand angle, seule la droite
+$A = \pi/2$ en traverse l'intérieur~; d'après la sous-section~1.3,
+\[
+\pi(\lambda + 1)\,\mathcal{S} = 2\sin A \sin B \sin C
+\quad\text{si } A \le \pi/2,
+\qquad
+\pi(\lambda + 1)\,\mathcal{S} = 2\sin A \cos B \cos C
+\quad\text{si } A \ge \pi/2 .
+\]
+
+\paragraph{Le pli le long des triangles rectangles.}
+Au voisinage d'un point de la droite $A = \pi/2$ intérieur au domaine
+d'étude, $\sin 2B > 0$ et $\sin 2C > 0$, donc
+\[
+\pi(\lambda + 1)\,\mathcal{S}(A,B)
+= \tfrac{1}{2}\bigl(\varepsilon \sin 2A + \sin 2B - \sin 2(A + B)\bigr),
+\]
+avec $\varepsilon = 1$ si $A \le \pi/2$ et $\varepsilon = -1$ si
+$A \ge \pi/2$. La différence entre les deux expressions vaut $-\sin 2A$, qui
+s'annule sur la droite~: les deux morceaux se raccordent continûment, et sur
+la droite $\pi(\lambda + 1)\,\mathcal{S}(\pi/2, B) = \sin 2B$.
+
+La dérivée partielle en~$A$, à $B$ fixé, vaut
+$\varepsilon \cos 2A - \cos 2(A + B)$. En $A = \pi/2$, où
+$\cos 2A = -1$ et $\cos 2(A + B) = \cos 2C$, ses limites à gauche et à droite
+sont
+\[
+\partial_A^-\bigl(\pi(\lambda + 1)\,\mathcal{S}\bigr) = -1 - \cos 2C ,
+\qquad
+\partial_A^+\bigl(\pi(\lambda + 1)\,\mathcal{S}\bigr) = 1 - \cos 2C ,
+\]
+avec $C = \pi/2 - B$. Le saut vaut~$2$ en tout point de la droite~: la
+fonction n'est différentiable en aucun point de la droite $A = \pi/2$. Le
+gradient saute du vecteur $(2,0)$, normal à la droite, tandis que la
+restriction à la droite, $B \mapsto \sin 2B$, est de classe~$C^\infty$. Le
+graphe présente donc un pli le long des triangles rectangles.
+
+Comme $-1 - \cos 2C \le 0 \le 1 - \cos 2C$, la restriction de
+$\pi(\lambda + 1)\,\mathcal{S}$ à une droite $B = \text{constante}$ a un
+minimum local en $A = \pi/2$~: le long de chacune de ces droites, le
+triangle rectangle est un minimum local.
+
+Les dérivées partielles restent bornées sur~$\mathcal{D}$ privé des trois
+droites~: $\pi(\lambda + 1)\,\mathcal{S}$ est lipschitzienne sur~$\mathcal{D}$.
+Le comportement au bord du domaine, formé des triangles dégénérés, est
+étudié avec les sections particulières (sous-section~2.5).
 
 \subsection{Sections particulières}
 
