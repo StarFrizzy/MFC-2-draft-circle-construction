@@ -237,9 +237,56 @@ triangles obtus au-dessus des trois coins de~$\mathcal{D}$.
 
 \subsection{Symétries et domaine d'étude}
 
-\begin{inprogress}
-À rédiger.
-\end{inprogress}
+L'expression
+\[
+\mathcal{S}(T,\lambda)
+= \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}
+       {2\pi(\lambda + 1)}
+\]
+ne change pas quand on permute de façon quelconque les angles $A$, $B$, $C$.
+Elle ne change donc ni par une permutation circulaire des noms des sommets,
+ce qui vaut pour toute construction (document~0), ni par l'échange de deux
+sommets. Un triangle~$T$ et son image~$\overline{T}$ par une réflexion ont
+les mêmes angles~; avec les notations du paragraphe «~Sens de parcours~» du
+document~0, la fonctionnelle obtenue avec l'ordre de parcours inverse vérifie
+donc
+\[
+\mathcal{S}_-(T) = \mathcal{S}(\overline{T}) = \mathcal{S}(T).
+\]
+
+Le domaine d'étude est celui du document~0, formé des deux chambres
+$A \ge B \ge C$ et $A \ge C \ge B$. L'échange de $B$ et de~$C$ envoie le
+point $(A,B)$ de la première chambre sur le point $(A, \pi - A - B)$ de la
+seconde, son symétrique par rapport à la droite $B = C$, d'équation
+$A + 2B = \pi$. Comme
+\[
+\mathcal{S}(A, B) = \mathcal{S}(A, \pi - A - B),
+\]
+le graphe de~$\mathcal{S}$ sur le domaine d'étude est symétrique par rapport
+au plan vertical qui contient cette droite (figure~\ref{fig:S-3d-chambers}),
+et $\mathcal{S}$ est connue sur tout le domaine d'étude dès qu'elle l'est sur
+la chambre $A \ge B \ge C$. Nous gardons cependant les deux chambres, pour
+rester dans le cadre du document~0.
+
+\begin{qabox}{Que valent $\mathcal{S}_{\mathrm{s}}$ et $\mathcal{S}_{\mathrm{a}}$~?}
+Les fonctionnelles symétrique et antisymétrique du document~0 sont ici
+\[
+\mathcal{S}_{\mathrm{s}} = \tfrac{1}{2}\,(\mathcal{S} + \mathcal{S}_-),
+\qquad
+\mathcal{S}_{\mathrm{a}} = \tfrac{1}{2}\,(\mathcal{S} - \mathcal{S}_-).
+\]
+Comme $\mathcal{S}_- = \mathcal{S}$, on a
+\[
+\mathcal{S}_{\mathrm{s}} = \mathcal{S},
+\qquad
+\mathcal{S}_{\mathrm{a}} = 0.
+\]
+Pour tout point~$P$ de la chambre $A \ge B \ge C$, de point
+miroir~$\overline{P}$ dans la chambre $A \ge C \ge B$, les relations
+$\mathcal{S}(P) = \mathcal{S}_{\mathrm{s}}(P) + \mathcal{S}_{\mathrm{a}}(P)$ et
+$\mathcal{S}(\overline{P}) = \mathcal{S}_{\mathrm{s}}(P) - \mathcal{S}_{\mathrm{a}}(P)$
+du document~0 donnent $\mathcal{S}(P) = \mathcal{S}(\overline{P})$.
+\end{qabox}
 
 \subsection{Dépendance en \texorpdfstring{$\lambda$}{lambda}}
 

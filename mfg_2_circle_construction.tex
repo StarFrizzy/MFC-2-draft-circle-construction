@@ -239,9 +239,55 @@ triangles above the three corners of~$\mathcal{D}$.
 
 \subsection{Symmetries and study domain}
 
-\begin{inprogress}
-To be written.
-\end{inprogress}
+The expression
+\[
+\mathcal{S}(T,\lambda)
+= \frac{\lvert \sin 2A \rvert + \lvert \sin 2B \rvert + \lvert \sin 2C \rvert}
+       {2\pi(\lambda + 1)}
+\]
+does not change under any permutation of the angles $A$, $B$, $C$. It is
+therefore unchanged both by a circular permutation of the names of the
+vertices, which holds for every construction (Document~0), and by the
+exchange of two vertices. A triangle~$T$ and its image~$\overline{T}$ under
+a reflection have the same angles; with the notation of the paragraph
+``Order of traversal'' of Document~0, the functional obtained with the reverse
+order of the vertices therefore satisfies
+\[
+\mathcal{S}_-(T) = \mathcal{S}(\overline{T}) = \mathcal{S}(T).
+\]
+
+The study domain is that of Document~0, made of the two chambers
+$A \ge B \ge C$ and $A \ge C \ge B$. Exchanging $B$ and~$C$ maps the point
+$(A,B)$ of the first chamber to the point $(A, \pi - A - B)$ of the second,
+its mirror image in the line $B = C$, of equation $A + 2B = \pi$. Since
+\[
+\mathcal{S}(A, B) = \mathcal{S}(A, \pi - A - B),
+\]
+the graph of~$\mathcal{S}$ over the study domain is symmetric with respect to
+the vertical plane containing this line (Figure~\ref{fig:S-3d-chambers}), and
+$\mathcal{S}$ is known on the whole study domain as soon as it is known on
+the chamber $A \ge B \ge C$. We nevertheless keep both chambers, to stay
+within the framework of Document~0.
+
+\begin{qabox}{What are $\mathcal{S}_{\mathrm{s}}$ and $\mathcal{S}_{\mathrm{a}}$?}
+The symmetric and antisymmetric functionals of Document~0 are here
+\[
+\mathcal{S}_{\mathrm{s}} = \tfrac{1}{2}\,(\mathcal{S} + \mathcal{S}_-),
+\qquad
+\mathcal{S}_{\mathrm{a}} = \tfrac{1}{2}\,(\mathcal{S} - \mathcal{S}_-).
+\]
+Since $\mathcal{S}_- = \mathcal{S}$,
+\[
+\mathcal{S}_{\mathrm{s}} = \mathcal{S},
+\qquad
+\mathcal{S}_{\mathrm{a}} = 0.
+\]
+For every point~$P$ of the chamber $A \ge B \ge C$, with mirror
+point~$\overline{P}$ in the chamber $A \ge C \ge B$, the relations
+$\mathcal{S}(P) = \mathcal{S}_{\mathrm{s}}(P) + \mathcal{S}_{\mathrm{a}}(P)$ and
+$\mathcal{S}(\overline{P}) = \mathcal{S}_{\mathrm{s}}(P) - \mathcal{S}_{\mathrm{a}}(P)$
+of Document~0 give $\mathcal{S}(P) = \mathcal{S}(\overline{P})$.
+\end{qabox}
 
 \subsection{Dependence on \texorpdfstring{$\lambda$}{lambda}}
 
