@@ -472,14 +472,107 @@ Le comportement au bord du domaine, formé des triangles dégénérés, est
 
 \subsection{Sections particulières}
 
-\begin{inprogress}
-À rédiger. Sections du graphe de~$\mathcal{S}$ par les plans verticaux
-contenant la droite verticale au-dessus du sommet $A = \pi$ du domaine. Chaque
-section correspond à un rapport fixé $B/C = t$, $t \in \left]0,+\infty\right[$,
-et relie le sommet $A = \pi$ au côté $A = 0$~; les limites $t \to 0$ et
-$t \to +\infty$ redonnent les côtés $B = 0$ et $C = 0$. Ces sections comprennent
-le comportement de~$\mathcal{S}$ au bord du domaine.
-\end{inprogress}
+On note encore $\pi(\lambda + 1)\,\mathcal{S}$ la fonction des angles
+étudiée à la sous-section précédente. Les sections ci-dessous sont ses
+restrictions à des segments du domaine d'étude~; chacune est une fonction
+d'une seule variable, dont on donne l'expression exacte. Sur le bord du
+domaine, formé des triangles dégénérés, $\pi(\lambda + 1)\,\mathcal{S}$ est
+définie par continuité.
+
+\paragraph{Rayons issus du sommet $A = \pi$.}
+Pour $t \in \left[0,+\infty\right]$, le rayon de rapport $B/C = t$ est formé
+des triangles
+\[
+A = \pi - u, \qquad B = \alpha u, \qquad C = (1 - \alpha)\, u,
+\qquad\text{avec}\quad \alpha = \frac{t}{1 + t} \in [0,1],
+\quad u = B + C \ge 0 .
+\]
+Les valeurs $t = 0$ et $t = +\infty$ correspondent aux côtés $B = 0$ et
+$C = 0$ du domaine. L'échange de $B$ et de~$C$ (sous-section~2.1) remplace
+$t$ par $1/t$ sans changer la valeur~; il suffit donc de prendre
+$t \in [0,1]$, c'est-à-dire $\alpha \in [0, 1/2]$, ce qui place le rayon dans
+la chambre $A \ge C \ge B$. Le rayon y reste tant que $A \ge C$, soit
+$u \le \pi/(2 - \alpha)$~; il aboutit alors au triangle isocèle $A = C$.
+
+Comme $\lvert \sin 2A \rvert = \lvert \sin 2u \rvert$, et que
+$\alpha u \le (1 - \alpha)\, u \le \pi/2$ sur ce segment, les expressions de
+la sous-section~1.3 donnent
+\[
+\pi(\lambda + 1)\,\mathcal{S} =
+\begin{cases}
+2 \sin u \,\cos(\alpha u)\, \cos\bigl((1 - \alpha) u\bigr)
+& \text{si } 0 \le u \le \pi/2 \quad (A \ge \pi/2),\\[4pt]
+2 \sin u \,\sin(\alpha u)\, \sin\bigl((1 - \alpha) u\bigr)
+& \text{si } \pi/2 \le u \le \pi/(2 - \alpha) \quad (A \le \pi/2).
+\end{cases}
+\]
+Les deux expressions valent $\sin(\alpha\pi)$ en $u = \pi/2$, point où le
+rayon traverse le pli de la sous-section~2.4. Pour $t = 1$, le rayon est la
+droite des triangles isocèles $B = C$, et il aboutit au triangle
+équilatéral, où la valeur est $3\sqrt3/4$.
+
+\paragraph{Comportement au bord.}
+Les valeurs extrêmes de~$u$ et de~$t$ donnent le comportement sur le bord du
+domaine d'étude.
+\begin{itemize}
+\item \emph{Au sommet $A = \pi$.} Quand $u \to 0$,
+$\pi(\lambda + 1)\,\mathcal{S} = 2u + O(u^3)$, quel que soit~$t$~: la
+valeur tend vers~$0$, avec la même pente~$2$ dans toutes les directions.
+\item \emph{Sur le côté $B = 0$} ($t = 0$, $\alpha = 0$). Le segment
+s'arrête en $u = \pi/2$ et la seconde expression disparaît~; on obtient
+$\pi(\lambda + 1)\,\mathcal{S} = 2 \sin u \cos u = \sin 2C$, pour
+$C \in [0,\pi/2]$. La valeur n'est pas nulle sur ce côté~: elle s'annule
+seulement aux extrémités $(\pi, 0, 0)$ et $(\pi/2, 0, \pi/2)$, et atteint~$1$
+en $C = \pi/4$.
+\item \emph{Sur le côté $C = 0$.} Par l'échange de $B$ et de~$C$,
+$\pi(\lambda + 1)\,\mathcal{S} = \sin 2B$, pour $B \in [0,\pi/2]$.
+\end{itemize}
+Sur le bord du domaine d'étude, $\mathcal{S}$ ne s'annule donc qu'au sommet
+$A = \pi$ et aux deux triangles dégénérés $(\pi/2, 0, \pi/2)$ et
+$(\pi/2, \pi/2, 0)$.
+
+\paragraph{Rayons issus du triangle équilatéral.}
+Pour un angle~$\theta$, on considère les triangles
+\[
+A = \tfrac{\pi}{3} + r\cos\theta, \qquad
+B = \tfrac{\pi}{3} + r\sin\theta, \qquad
+C = \tfrac{\pi}{3} - r(\cos\theta + \sin\theta),
+\qquad r \ge 0 .
+\]
+Le rayon entre dans le domaine d'étude si $A \ge B$ et $A \ge C$ pour $r$
+petit, c'est-à-dire si $\theta \in [-\arctan 2,\ \pi/4]$~; les valeurs
+extrêmes correspondent aux droites $A = C$ et $A = B$. Sur ce segment,
+$\cos\theta > 0$, et le rayon atteint le bord du domaine en
+\[
+r_{\max} = \frac{\pi}{3\max\bigl(-\sin\theta,\ \cos\theta + \sin\theta\bigr)} ,
+\]
+sur le côté $B = 0$ si $-\sin\theta > \cos\theta + \sin\theta$, sur le côté
+$C = 0$ dans le cas contraire, et au sommet $A = \pi$ en cas d'égalité,
+c'est-à-dire pour $\theta = -\arctan(1/2)$. Il traverse le pli $A = \pi/2$ en
+$r_\perp = \pi/(6\cos\theta) \le r_{\max}$, avec égalité seulement pour les
+deux directions extrêmes. Les angles $B$ et~$C$ restant dans $[0,\pi/2]$, on
+a
+\[
+\pi(\lambda + 1)\,\mathcal{S} =
+\begin{cases}
+2 \sin A \sin B \sin C & \text{si } 0 \le r \le r_\perp,\\[2pt]
+2 \sin A \cos B \cos C & \text{si } r_\perp \le r \le r_{\max},
+\end{cases}
+\]
+avec les angles ci-dessus. Au voisinage du triangle équilatéral,
+\[
+\pi(\lambda + 1)\,\mathcal{S}
+= \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3)~:
+\]
+la dérivée en $r = 0$ est nulle, et le coefficient de~$r^2$ est strictement
+négatif dans toutes les directions.
+
+\paragraph{Rayons issus de l'origine.}
+Les rayons issus du point $(A,B) = (0,0)$, qui correspond au triangle
+dégénéré $(0, 0, \pi)$, sont formés des triangles de rapport $B/A$ fixé. Une
+permutation des angles les envoie sur les rayons issus du sommet $A = \pi$,
+et $\mathcal{S}$ ne dépend pas de l'ordre des angles~: ils donnent les mêmes
+profils.
 
 \subsection{Points critiques et maxima locaux}
 

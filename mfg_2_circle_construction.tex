@@ -469,14 +469,106 @@ studied with the particular sections (Subsection~2.5).
 
 \subsection{Particular sections}
 
-\begin{inprogress}
-To be written. Sections of the graph of~$\mathcal{S}$ by the vertical planes
-containing the vertical line above the vertex $A = \pi$ of the domain. Each
-section corresponds to a fixed ratio $B/C = t$, $t \in \left]0,+\infty\right[$,
-and joins the vertex $A = \pi$ to the side $A = 0$; the limits $t \to 0$ and
-$t \to +\infty$ give the sides $B = 0$ and $C = 0$. These sections include the
-behaviour of~$\mathcal{S}$ at the boundary of the domain.
-\end{inprogress}
+We still write $\pi(\lambda + 1)\,\mathcal{S}$ for the function of the
+angles studied in the previous subsection. The sections below are its
+restrictions to segments of the study domain; each is a function of a single
+variable, whose exact expression is given. On the boundary of the domain,
+made of degenerate triangles, $\pi(\lambda + 1)\,\mathcal{S}$ is defined by
+continuity.
+
+\paragraph{Rays from the vertex $A = \pi$.}
+For $t \in \left[0,+\infty\right]$, the ray of ratio $B/C = t$ is made of
+the triangles
+\[
+A = \pi - u, \qquad B = \alpha u, \qquad C = (1 - \alpha)\, u,
+\qquad\text{with}\quad \alpha = \frac{t}{1 + t} \in [0,1],
+\quad u = B + C \ge 0 .
+\]
+The values $t = 0$ and $t = +\infty$ correspond to the sides $B = 0$ and
+$C = 0$ of the domain. Exchanging $B$ and~$C$ (Subsection~2.1) replaces $t$
+by $1/t$ without changing the value; it is therefore enough to take
+$t \in [0,1]$, that is $\alpha \in [0, 1/2]$, which places the ray in the
+chamber $A \ge C \ge B$. The ray stays there as long as $A \ge C$, that is
+$u \le \pi/(2 - \alpha)$; it then ends at the isosceles triangle $A = C$.
+
+Since $\lvert \sin 2A \rvert = \lvert \sin 2u \rvert$, and
+$\alpha u \le (1 - \alpha)\, u \le \pi/2$ on this segment, the expressions of
+Subsection~1.3 give
+\[
+\pi(\lambda + 1)\,\mathcal{S} =
+\begin{cases}
+2 \sin u \,\cos(\alpha u)\, \cos\bigl((1 - \alpha) u\bigr)
+& \text{if } 0 \le u \le \pi/2 \quad (A \ge \pi/2),\\[4pt]
+2 \sin u \,\sin(\alpha u)\, \sin\bigl((1 - \alpha) u\bigr)
+& \text{if } \pi/2 \le u \le \pi/(2 - \alpha) \quad (A \le \pi/2).
+\end{cases}
+\]
+Both expressions equal $\sin(\alpha\pi)$ at $u = \pi/2$, where the ray
+crosses the fold of Subsection~2.4. For $t = 1$, the ray is the line of
+isosceles triangles $B = C$, and it ends at the equilateral triangle, where
+the value is $3\sqrt3/4$.
+
+\paragraph{Behaviour at the boundary.}
+The extreme values of~$u$ and~$t$ give the behaviour on the boundary of the
+study domain.
+\begin{itemize}
+\item \emph{At the vertex $A = \pi$.} As $u \to 0$,
+$\pi(\lambda + 1)\,\mathcal{S} = 2u + O(u^3)$, whatever~$t$: the value tends
+to~$0$, with the same slope~$2$ in every direction.
+\item \emph{On the side $B = 0$} ($t = 0$, $\alpha = 0$). The segment stops
+at $u = \pi/2$ and the second expression disappears; we get
+$\pi(\lambda + 1)\,\mathcal{S} = 2 \sin u \cos u = \sin 2C$, for
+$C \in [0,\pi/2]$. The value is not zero on this side: it vanishes only at
+the endpoints $(\pi, 0, 0)$ and $(\pi/2, 0, \pi/2)$, and reaches~$1$ at
+$C = \pi/4$.
+\item \emph{On the side $C = 0$.} By exchanging $B$ and~$C$,
+$\pi(\lambda + 1)\,\mathcal{S} = \sin 2B$, for $B \in [0,\pi/2]$.
+\end{itemize}
+On the boundary of the study domain, $\mathcal{S}$ therefore vanishes only at
+the vertex $A = \pi$ and at the two degenerate triangles
+$(\pi/2, 0, \pi/2)$ and $(\pi/2, \pi/2, 0)$.
+
+\paragraph{Rays from the equilateral triangle.}
+For an angle~$\theta$, consider the triangles
+\[
+A = \tfrac{\pi}{3} + r\cos\theta, \qquad
+B = \tfrac{\pi}{3} + r\sin\theta, \qquad
+C = \tfrac{\pi}{3} - r(\cos\theta + \sin\theta),
+\qquad r \ge 0 .
+\]
+The ray enters the study domain if $A \ge B$ and $A \ge C$ for small~$r$,
+that is if $\theta \in [-\arctan 2,\ \pi/4]$; the extreme values correspond
+to the lines $A = C$ and $A = B$. On this range, $\cos\theta > 0$, and the
+ray reaches the boundary of the domain at
+\[
+r_{\max} = \frac{\pi}{3\max\bigl(-\sin\theta,\ \cos\theta + \sin\theta\bigr)} ,
+\]
+on the side $B = 0$ if $-\sin\theta > \cos\theta + \sin\theta$, on the side
+$C = 0$ otherwise, and at the vertex $A = \pi$ in case of equality, that is
+for $\theta = -\arctan(1/2)$. It crosses the fold $A = \pi/2$ at
+$r_\perp = \pi/(6\cos\theta) \le r_{\max}$, with equality only for the two
+extreme directions. Since the angles $B$ and~$C$ stay in $[0,\pi/2]$,
+\[
+\pi(\lambda + 1)\,\mathcal{S} =
+\begin{cases}
+2 \sin A \sin B \sin C & \text{if } 0 \le r \le r_\perp,\\[2pt]
+2 \sin A \cos B \cos C & \text{if } r_\perp \le r \le r_{\max},
+\end{cases}
+\]
+with the angles above. Near the equilateral triangle,
+\[
+\pi(\lambda + 1)\,\mathcal{S}
+= \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3):
+\]
+the derivative at $r = 0$ vanishes, and the coefficient of~$r^2$ is strictly
+negative in every direction.
+
+\paragraph{Rays from the origin.}
+The rays from the point $(A,B) = (0,0)$, which corresponds to the degenerate
+triangle $(0, 0, \pi)$, are made of the triangles with a fixed ratio $B/A$. A
+permutation of the angles maps them to the rays from the vertex $A = \pi$,
+and $\mathcal{S}$ does not depend on the order of the angles: they give the
+same profiles.
 
 \subsection{Critical points and local maxima}
 
