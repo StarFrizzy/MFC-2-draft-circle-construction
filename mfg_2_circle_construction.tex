@@ -644,9 +644,69 @@ strictly positive.
 
 \subsection{Level curves}
 
-\begin{inprogress}
-To be written.
-\end{inprogress}
+By Subsection~2.3, the level curve $\mathcal{S}(\cdot,\lambda) = c$ is the
+level curve $\pi(\lambda + 1)\,\mathcal{S} = k$ with
+$k = \pi(\lambda + 1)\, c$; it does not depend on~$\lambda$ once $k$ is
+fixed. By Subsection~2.6, $k$ ranges over $[0,\ 3\sqrt3/4]$.
+
+\paragraph{A suitable expression.}
+Let $d = B - C$, so that $B = (\pi - A + d)/2$ and $C = (\pi - A - d)/2$.
+Since $2\sin B \sin C = \cos d + \cos A$ and
+$2\cos B \cos C = \cos d - \cos A$, the two expressions of Subsection~1.3
+read, on the study domain,
+\[
+\pi(\lambda + 1)\,\mathcal{S} = \sin A\,\bigl(\cos d + \lvert \cos A \rvert\bigr),
+\]
+the absolute value combining the acute case ($\cos A \ge 0$) and the obtuse
+case ($\cos A \le 0$). In the coordinates $(A,d)$, the study domain is
+defined by $\lvert d \rvert \le 3A - \pi$ (condition $A \ge B$ and $A \ge C$)
+and $\lvert d \rvert \le \pi - A$ (condition $B, C \ge 0$); the first
+condition is the stronger one if $A \le \pi/2$, the second if $A \ge \pi/2$.
+
+\paragraph{Equation and parametrisation.}
+The level curve~$k$ has equation
+\[
+\cos d = \frac{k}{\sin A} - \lvert \cos A \rvert .
+\]
+It is therefore parametrised by the angle~$A$: for each
+$A \in \left]0,\pi\right[$, it contains the points
+\[
+d = \pm \arccos\Bigl(\frac{k}{\sin A} - \lvert \cos A \rvert\Bigr),
+\]
+when this number exists and satisfies both conditions of the domain. The
+number $k/\sin A - \lvert \cos A \rvert$ is at most~$1$ if and only if
+\[
+k \le \sin A\,\bigl(1 + \lvert \cos A \rvert\bigr),
+\]
+the right-hand side being the value on the line of isosceles triangles
+$d = 0$. Changing $d$ into~$-d$ is the exchange of $B$ and~$C$: each level
+curve is symmetric with respect to the line $d = 0$ (Subsection~2.1).
+
+\paragraph{The correspondence~$\Phi$ in these coordinates.}
+The triangle $\Phi(ABC)$ has angles $(\pi - A,\ \pi/2 - C,\ \pi/2 - B)$, so
+$A' = \pi - A$ and $d' = (\pi/2 - C) - (\pi/2 - B) = d$. In the coordinates
+$(A,d)$, $\Phi$ is the reflection $A \mapsto \pi - A$, which preserves
+$\sin A$ and $\lvert \cos A \rvert$, which gives back
+$\mathcal{S} \circ \Phi = \mathcal{S}$. It maps the acute part of each level
+curve into its obtuse part: the condition $\lvert d \rvert \le 3A - \pi$
+becomes $\lvert d \rvert \le 2\pi - 3A'$, stronger than
+$\lvert d \rvert \le \pi - A'$ for $A' \ge \pi/2$.
+
+\paragraph{Particular intersections.}
+\begin{itemize}
+\item \emph{The fold $A = \pi/2$.} The equation becomes $\cos d = k$: the
+level curve~$k$ meets the fold at $d = \pm\arccos k$ if $k \le 1$, and does
+not meet it if $k > 1$.
+\item \emph{The sides $B = 0$ and $C = 0$.} The values there are $\sin 2C$
+and $\sin 2B$, at most~$1$ (Subsection~2.5): the level curves $k > 1$ do not
+meet them.
+\item \emph{The extreme levels.} For $k = 3\sqrt3/4$, the curve reduces to
+the two maxima, $(A,d) = (\pi/3, 0)$ and $(2\pi/3, 0)$. For $k = 0$, it
+reduces to the three boundary points where $\mathcal{S}$ vanishes.
+\end{itemize}
+For $1 < k < 3\sqrt3/4$, the level curve~$k$ is therefore made of a part in
+the acute triangles and a part in the obtuse triangles, separated by the
+fold.
 
 \printeditnotes
 

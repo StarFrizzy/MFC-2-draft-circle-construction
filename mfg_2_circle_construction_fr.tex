@@ -649,9 +649,70 @@ positifs.
 
 \subsection{Courbes de niveau}
 
-\begin{inprogress}
-À rédiger.
-\end{inprogress}
+D'après la sous-section~2.3, la courbe de niveau $\mathcal{S}(\cdot,\lambda) = c$
+est la courbe de niveau $\pi(\lambda + 1)\,\mathcal{S} = k$ avec
+$k = \pi(\lambda + 1)\, c$~; elle ne dépend pas de~$\lambda$ une fois $k$
+fixé. D'après la sous-section~2.6, $k$ décrit $[0,\ 3\sqrt3/4]$.
+
+\paragraph{Une expression adaptée.}
+On pose $d = B - C$, de sorte que $B = (\pi - A + d)/2$ et
+$C = (\pi - A - d)/2$. Comme $2\sin B \sin C = \cos d + \cos A$ et
+$2\cos B \cos C = \cos d - \cos A$, les deux expressions de la
+sous-section~1.3 s'écrivent, sur le domaine d'étude,
+\[
+\pi(\lambda + 1)\,\mathcal{S} = \sin A\,\bigl(\cos d + \lvert \cos A \rvert\bigr),
+\]
+la valeur absolue réunissant le cas aigu ($\cos A \ge 0$) et le cas obtus
+($\cos A \le 0$). Dans les coordonnées $(A,d)$, le domaine d'étude est
+défini par $\lvert d \rvert \le 3A - \pi$ (condition $A \ge B$ et $A \ge C$)
+et $\lvert d \rvert \le \pi - A$ (condition $B, C \ge 0$)~; la première
+condition est la plus forte si $A \le \pi/2$, la seconde si $A \ge \pi/2$.
+
+\paragraph{Équation et paramétrage.}
+La courbe de niveau~$k$ a pour équation
+\[
+\cos d = \frac{k}{\sin A} - \lvert \cos A \rvert .
+\]
+Elle se paramètre donc par l'angle~$A$~: pour chaque $A \in \left]0,\pi\right[$,
+elle contient les points
+\[
+d = \pm \arccos\Bigl(\frac{k}{\sin A} - \lvert \cos A \rvert\Bigr),
+\]
+quand ce nombre existe et vérifie les deux conditions du domaine. Le
+nombre $k/\sin A - \lvert \cos A \rvert$ est au plus~$1$ si et seulement si
+\[
+k \le \sin A\,\bigl(1 + \lvert \cos A \rvert\bigr),
+\]
+le membre de droite étant la valeur sur la droite des triangles isocèles
+$d = 0$. Le changement de~$d$ en~$-d$ est l'échange de $B$ et de~$C$~: chaque
+courbe de niveau est symétrique par rapport à la droite $d = 0$
+(sous-section~2.1).
+
+\paragraph{La correspondance~$\Phi$ dans ces coordonnées.}
+Le triangle $\Phi(ABC)$ a pour angles $(\pi - A,\ \pi/2 - C,\ \pi/2 - B)$,
+donc $A' = \pi - A$ et $d' = (\pi/2 - C) - (\pi/2 - B) = d$. Dans les
+coordonnées $(A,d)$, $\Phi$ est la symétrie $A \mapsto \pi - A$, qui conserve
+$\sin A$ et $\lvert \cos A \rvert$, ce qui redonne
+$\mathcal{S} \circ \Phi = \mathcal{S}$. Elle envoie la partie aiguë de chaque
+courbe de niveau dans sa partie obtuse~: la condition $\lvert d \rvert \le 3A - \pi$
+devient $\lvert d \rvert \le 2\pi - 3A'$, plus forte que
+$\lvert d \rvert \le \pi - A'$ pour $A' \ge \pi/2$.
+
+\paragraph{Intersections particulières.}
+\begin{itemize}
+\item \emph{Le pli $A = \pi/2$.} L'équation devient $\cos d = k$~: la courbe
+de niveau~$k$ coupe le pli en $d = \pm\arccos k$ si $k \le 1$, et ne le
+coupe pas si $k > 1$.
+\item \emph{Les côtés $B = 0$ et $C = 0$.} Les valeurs y sont $\sin 2C$ et
+$\sin 2B$, au plus~$1$ (sous-section~2.5)~: les courbes de niveau $k > 1$ ne
+les rencontrent pas.
+\item \emph{Les niveaux extrêmes.} Pour $k = 3\sqrt3/4$, la courbe se réduit
+aux deux maxima, $(A,d) = (\pi/3, 0)$ et $(2\pi/3, 0)$. Pour $k = 0$, elle se
+réduit aux trois points du bord où $\mathcal{S}$ s'annule.
+\end{itemize}
+Pour $1 < k < 3\sqrt3/4$, la courbe de niveau~$k$ est donc formée d'une partie
+dans les triangles aigus et d'une partie dans les triangles obtus, séparées
+par le pli.
 
 \printeditnotes
 
