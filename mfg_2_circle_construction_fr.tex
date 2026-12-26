@@ -459,12 +459,26 @@ avec $C = \pi/2 - B$. Le saut vaut~$2$ en tout point de la droite~: la
 fonction n'est différentiable en aucun point de la droite $A = \pi/2$. Le
 gradient saute du vecteur $(2,0)$, normal à la droite, tandis que la
 restriction à la droite, $B \mapsto \sin 2B$, est de classe~$C^\infty$. Le
-graphe présente donc un pli le long des triangles rectangles.
+graphe présente donc un pli le long des triangles rectangles
+(figure~\ref{fig:S-fold}).
 
 Comme $-1 - \cos 2C \le 0 \le 1 - \cos 2C$, la restriction de
 $\pi(\lambda + 1)\,\mathcal{S}$ à une droite $B = \text{constante}$ a un
 minimum local en $A = \pi/2$~: le long de chacune de ces droites, le
 triangle rectangle est un minimum local.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_fold.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_fold.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_fold.pdf} non encore générée.}}%
+}
+\caption{Restrictions de $\pi(\lambda + 1)\,\mathcal{S}$ aux droites $B = B_0$ du domaine d'étude, pour $B_0 = \pi/12$, $\pi/6$, $\pi/4$, $\pi/3$, en fonction de~$A$. La droite verticale en pointillés est $A = \pi/2$, où chaque courbe présente un angle. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_S_fold.ipynb}{ouvrir dans Colab}.}
+\label{fig:S-fold}
+\end{figure}
+
 
 Les dérivées partielles restent bornées sur~$\mathcal{D}$ privé des trois
 droites~: $\pi(\lambda + 1)\,\mathcal{S}$ est lipschitzienne sur~$\mathcal{D}$.
@@ -510,7 +524,20 @@ la sous-section~1.3 donnent
 Les deux expressions valent $\sin(\alpha\pi)$ en $u = \pi/2$, point où le
 rayon traverse le pli de la sous-section~2.4. Pour $t = 1$, le rayon est la
 droite des triangles isocèles $B = C$, et il aboutit au triangle
-équilatéral, où la valeur est $3\sqrt3/4$.
+équilatéral, où la valeur est $3\sqrt3/4$ (figure~\ref{fig:S-rays-vertex}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_rays_vertex.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_rays_vertex.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_rays\_vertex.pdf} non encore générée.}}%
+}
+\caption{Sections de $\pi(\lambda + 1)\,\mathcal{S}$ le long des rayons issus du sommet $A = \pi$, pour $t = B/C = 0$, $1/4$, $1/2$, $1$, en fonction de $u = \pi - A$, jusqu'au triangle isocèle $A = C$. La droite verticale en pointillés est $u = \pi/2$~; la droite horizontale pointillée est le maximum $3\sqrt3/4$. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_vertex.ipynb}{ouvrir dans Colab}.}
+\label{fig:S-rays-vertex}
+\end{figure}
+
 
 \paragraph{Comportement au bord.}
 Les valeurs extrêmes de~$u$ et de~$t$ donnent le comportement sur le bord du
@@ -566,7 +593,20 @@ avec les angles ci-dessus. Au voisinage du triangle équilatéral,
 = \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3)~:
 \]
 la dérivée en $r = 0$ est nulle, et le coefficient de~$r^2$ est strictement
-négatif dans toutes les directions.
+négatif dans toutes les directions (figure~\ref{fig:S-rays-equilateral}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_rays_equilateral.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_rays_equilateral.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_rays\_equilateral.pdf} non encore générée.}}%
+}
+\caption{Sections de $\pi(\lambda + 1)\,\mathcal{S}$ le long des rayons issus du triangle équilatéral, pour $\theta = -\arctan 2$, $-\arctan(1/2)$, $0$, $\pi/4$, en fonction de~$r \in [0, r_{\max}]$. Le point sur chaque courbe marque la traversée du pli, en $r_\perp$~; la droite horizontale pointillée est le maximum $3\sqrt3/4$. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_equilateral.ipynb}{ouvrir dans Colab}.}
+\label{fig:S-rays-equilateral}
+\end{figure}
+
 
 \paragraph{Rayons issus de l'origine.}
 Les rayons issus du point $(A,B) = (0,0)$, qui correspond au triangle
@@ -713,7 +753,19 @@ réduit aux trois points du bord où $\mathcal{S}$ s'annule.
 \end{itemize}
 Pour $1 < k < 3\sqrt3/4$, la courbe de niveau~$k$ est donc formée d'une partie
 dans les triangles aigus et d'une partie dans les triangles obtus, séparées
-par le pli.
+par le pli (figure~\ref{fig:S-level-curves}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_level_curves.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_level_curves.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_level\_curves.pdf} non encore générée.}}%
+}
+\caption{Courbes de niveau $\pi(\lambda + 1)\,\mathcal{S} = k$ sur le domaine d'étude, en coordonnées $(A,B)$, pour $k = 0{,}2$, $0{,}4$, $0{,}6$, $0{,}8$, $1$, $1{,}1$, $1{,}2$, $1{,}27$, tracées à partir de leur paramétrage par~$A$. La droite en tirets est le pli $A = \pi/2$, la droite pointillée celle des triangles isocèles $B = C$~; les deux points noirs sont les maxima. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/2-circle-construction/notebooks/fig_S_level_curves.ipynb}{ouvrir dans Colab}.}
+\label{fig:S-level-curves}
+\end{figure}
 
 \printeditnotes
 
