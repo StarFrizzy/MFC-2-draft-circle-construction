@@ -574,39 +574,42 @@ On the boundary of the study domain, $\mathcal{S}$ therefore vanishes only at
 the vertex $A = \pi$ and at the two degenerate triangles
 $(\pi/2, 0, \pi/2)$ and $(\pi/2, \pi/2, 0)$.
 
-\paragraph{Rays from the equilateral triangle.}
-For an angle~$\theta$, consider the triangles
+For the sections through the two maxima, the acute and the obtuse triangles are separated, and for each the maximum lying there is taken as the centre of a pencil of vertical planes (Figure~\ref{fig:S-pencils}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_pencils.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_pencils.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_pencils.pdf} not yet generated.}}%
+}
+\caption{The two pencils seen from above, in the $(A,B)$-plane: traces of the vertical planes through the equilateral triangle $(\pi/3, \pi/3)$ for the acute triangles (blue), and through $(2\pi/3, \pi/6)$ for the obtuse triangles (orange). The dashed line is the fold $A = \pi/2$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_pencils.ipynb}{open in Colab}.}
+\label{fig:S-pencils}
+\end{figure}
+
+\paragraph{Pencil of acute triangles, around the equilateral triangle.}
+The acute triangles of the study domain ($A \le \pi/2$) form the triangle with
+vertices $(\pi/3, \pi/3)$, $(\pi/2, 0)$ and $(\pi/2, \pi/2)$ in the
+$(A,B)$-plane. They are swept by the vertical planes containing the vertical
+axis through the equilateral triangle, a maximum of Subsection~2.6: for an
+angle~$\theta$,
 \[
 A = \tfrac{\pi}{3} + r\cos\theta, \qquad
 B = \tfrac{\pi}{3} + r\sin\theta, \qquad
 C = \tfrac{\pi}{3} - r(\cos\theta + \sin\theta),
-\qquad r \ge 0 .
+\qquad 0 \le r \le r_\perp = \frac{\pi}{6\cos\theta} ,
 \]
-The ray enters the study domain if $A \ge B$ and $A \ge C$ for small~$r$,
-that is if $\theta \in [-\arctan 2,\ \pi/4]$; the extreme values correspond
-to the lines $A = C$ and $A = B$. On this range, $\cos\theta > 0$, and the
-ray reaches the boundary of the domain at
-\[
-r_{\max} = \frac{\pi}{3\max\bigl(-\sin\theta,\ \cos\theta + \sin\theta\bigr)} ,
-\]
-on the side $B = 0$ if $-\sin\theta > \cos\theta + \sin\theta$, on the side
-$C = 0$ otherwise, and at the vertex $A = \pi$ in case of equality, that is
-for $\theta = -\arctan(1/2)$. It crosses the fold $A = \pi/2$ at
-$r_\perp = \pi/(6\cos\theta) \le r_{\max}$, with equality only for the two
-extreme directions. Since the angles $B$ and~$C$ stay in $[0,\pi/2]$,
+with $\theta \in [-\arctan 2,\ \pi/4]$; the extreme values correspond to the
+lines $A = C$ and $A = B$, and each section stops at the fold $A = \pi/2$,
+reached at $r = r_\perp$. Along the section,
 \[
 \pi(\lambda + 1)\,\mathcal{S} =
-\begin{cases}
 2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
   \sin\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
-  \sin\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
-& \text{if } 0 \le r \le r_\perp,\\[4pt]
-2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
-  \cos\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
-  \cos\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
-& \text{if } r_\perp \le r \le r_{\max}.
-\end{cases}
-\] Near the equilateral triangle,
+  \sin\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr),
+\]
+and, near the equilateral triangle,
 \[
 \pi(\lambda + 1)\,\mathcal{S}
 = \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3):
@@ -622,28 +625,69 @@ negative in every direction (Figure~\ref{fig:S-rays-equilateral}).
   \fbox{\parbox{0.6\textwidth}{\centering\small
     Figure \texttt{fig\_S\_rays\_equilateral.pdf} not yet generated.}}%
 }
-\caption{Sections of $\pi(\lambda + 1)\,\mathcal{S}$ along the rays from the equilateral triangle, for $\theta = -\arctan 2$, $-\arctan(1/2)$, $0$, $\pi/4$, as functions of~$r \in [0, r_{\max}]$. The dot on each curve marks the crossing of the fold, at $r_\perp$; the dotted horizontal line is the maximum $3\sqrt3/4$. The value of~$\lambda$ plays no role. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_equilateral.ipynb}{open in Colab}.}
+\caption{Sections of $\pi(\lambda + 1)\,\mathcal{S}$ in the acute triangles, along the vertical planes through the equilateral triangle, for $\theta = -\arctan 2$, $-\arctan(1/2)$, $0$, $\pi/4$, as functions of~$r \in [0, r_\perp]$, up to the fold $A = \pi/2$. The dotted horizontal line is the maximum $3\sqrt3/4$. The value of~$\lambda$ plays no role. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_equilateral.ipynb}{open in Colab}.}
 \label{fig:S-rays-equilateral}
 \end{figure}
 
-
-\paragraph{Rays from the origin.}
-The rays from the point $(A,B) = (0,0)$, which corresponds to the degenerate
-triangle $(0, 0, \pi)$, are made of the triangles $(A,\ tA,\ \pi - (1 + t)A)$
-with a fixed ratio $B/A = t$. In the study domain, $t \in [0,1]$ and
-$\pi/(2 + t) \le A \le \pi/(1 + t)$, and
+\paragraph{Pencil of obtuse triangles, around $(2\pi/3, \pi/6)$.}
+The obtuse triangles of the study domain ($A \ge \pi/2$) form the triangle
+with vertices $(\pi/2, 0)$, $(\pi, 0)$ and $(\pi/2, \pi/2)$. They are swept
+by the vertical planes containing the vertical axis through the triangle
+$(2\pi/3, \pi/6, \pi/6)$, the other maximum:
+\[
+A = \tfrac{2\pi}{3} + r\cos\theta, \qquad
+B = \tfrac{\pi}{6} + r\sin\theta, \qquad
+C = \tfrac{\pi}{6} - r(\cos\theta + \sin\theta),
+\qquad 0 \le r \le r_{\max} .
+\]
+This point is interior to the obtuse zone: $\theta$ makes a full turn, and
+the section stops at the first boundary met, the fold $A = \pi/2$, the side
+$B = 0$ or the side $C = 0$, that is
+\[
+r_{\max} = \frac{\pi}{6\max\bigl(-\cos\theta,\ -\sin\theta,\ \cos\theta + \sin\theta\bigr)} .
+\]
+Along the section,
 \[
 \pi(\lambda + 1)\,\mathcal{S} =
-\begin{cases}
-2 \sin A \,\sin(tA) \,\sin\bigl((1 + t)A\bigr) & \text{if } A \le \pi/2,\\[2pt]
--2 \sin A \,\cos(tA) \,\cos\bigl((1 + t)A\bigr) & \text{if } A \ge \pi/2.
-\end{cases}
+2 \sin\bigl(\tfrac{2\pi}{3} + r\cos\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{6} + r\sin\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{6} - r(\cos\theta + \sin\theta)\bigr),
 \]
-Exchanging the names $A$ and~$C$ maps the triangle
-$(A,\ tA,\ \pi - (1 + t)A)$ to the triangle $(\pi - u,\ tA,\ A)$ with
-$u = (1 + t)A$, which lies on the ray of ratio $B/C = t$ from the vertex
-$A = \pi$; since $\mathcal{S}$ does not depend on the order of the angles,
-the two triangles have the same value.
+and the expansion near the centre is the same as for the pencil of acute
+triangles:
+\[
+\pi(\lambda + 1)\,\mathcal{S}
+= \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3)
+\]
+(Figure~\ref{fig:S-rays-obtuse}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_rays_obtuse.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_rays_obtuse.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_rays\_obtuse.pdf} not yet generated.}}%
+}
+\caption{Sections of $\pi(\lambda + 1)\,\mathcal{S}$ in the obtuse triangles, along the vertical planes through the triangle $(2\pi/3, \pi/6, \pi/6)$, for $\theta = 0$, $\pi/4$, $3\pi/4$, $5\pi/4$, as functions of~$r \in [0, r_{\max}]$. The dotted horizontal line is the maximum $3\sqrt3/4$. The value of~$\lambda$ plays no role. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_obtuse.ipynb}{open in Colab}.}
+\label{fig:S-rays-obtuse}
+\end{figure}
+
+\paragraph{Link between the two pencils.}
+In the coordinates $(A,B)$, the map~$\Phi$ of Subsection~2.2 reads
+$(A,B) \mapsto (\pi - A,\ A + B - \pi/2)$. It is affine, maps the equilateral
+triangle to $(2\pi/3, \pi/6)$, and each line through the one to a line
+through the other, preserving~$\mathcal{S}$. The acute section of
+angle~$\theta$ is thus mapped to the obtuse section of direction
+$(-\cos\theta,\ \cos\theta + \sin\theta)$, travelled with
+$r' = \rho(\theta)\, r$, where
+$\rho(\theta) = \sqrt{1 + \cos^2\theta + \sin 2\theta}$; the two sections have
+the same profile. These images fill the triangle with vertices
+$(2\pi/3, \pi/6)$, $(\pi/2, 0)$ and $(\pi/2, \pi/2)$, that is the directions
+$\theta' \in [\pi - \arctan 2,\ 5\pi/4]$ of the obtuse pencil. The other
+obtuse sections cross the obtuse triangles with $A - C > \pi/2$ or
+$A - B > \pi/2$, which have no acute counterpart in the study domain
+(Subsection~2.2).
 
 \subsection{Critical points and local maxima}
 

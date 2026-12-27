@@ -578,40 +578,42 @@ Sur le bord du domaine d'étude, $\mathcal{S}$ ne s'annule donc qu'au sommet
 $A = \pi$ et aux deux triangles dégénérés $(\pi/2, 0, \pi/2)$ et
 $(\pi/2, \pi/2, 0)$.
 
-\paragraph{Rayons issus du triangle équilatéral.}
-Pour un angle~$\theta$, on considère les triangles
+Pour les sections qui passent par les deux maxima, on sépare les triangles aigus et les triangles obtus, et l'on prend pour chacun le maximum qui s'y trouve comme centre d'un faisceau de plans verticaux (figure~\ref{fig:S-pencils}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_pencils.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_pencils.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_pencils.pdf} non encore générée.}}%
+}
+\caption{Les deux faisceaux vus de dessus, dans le plan $(A,B)$~: traces des plans verticaux passant par le triangle équilatéral $(\pi/3, \pi/3)$ pour les triangles aigus (en bleu), et par $(2\pi/3, \pi/6)$ pour les triangles obtus (en orange). La droite en tirets est le pli $A = \pi/2$. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_pencils.ipynb}{ouvrir dans Colab}.}
+\label{fig:S-pencils}
+\end{figure}
+
+\paragraph{Faisceau des triangles aigus, autour du triangle équilatéral.}
+Les triangles aigus du domaine d'étude ($A \le \pi/2$) forment le triangle de
+sommets $(\pi/3, \pi/3)$, $(\pi/2, 0)$ et $(\pi/2, \pi/2)$ dans le plan
+$(A,B)$. On les parcourt par les plans verticaux qui contiennent l'axe
+vertical passant par le triangle équilatéral, maximum de la
+sous-section~2.6~: pour un angle~$\theta$,
 \[
 A = \tfrac{\pi}{3} + r\cos\theta, \qquad
 B = \tfrac{\pi}{3} + r\sin\theta, \qquad
 C = \tfrac{\pi}{3} - r(\cos\theta + \sin\theta),
-\qquad r \ge 0 .
+\qquad 0 \le r \le r_\perp = \frac{\pi}{6\cos\theta} ,
 \]
-Le rayon entre dans le domaine d'étude si $A \ge B$ et $A \ge C$ pour $r$
-petit, c'est-à-dire si $\theta \in [-\arctan 2,\ \pi/4]$~; les valeurs
-extrêmes correspondent aux droites $A = C$ et $A = B$. Sur ce segment,
-$\cos\theta > 0$, et le rayon atteint le bord du domaine en
-\[
-r_{\max} = \frac{\pi}{3\max\bigl(-\sin\theta,\ \cos\theta + \sin\theta\bigr)} ,
-\]
-sur le côté $B = 0$ si $-\sin\theta > \cos\theta + \sin\theta$, sur le côté
-$C = 0$ dans le cas contraire, et au sommet $A = \pi$ en cas d'égalité,
-c'est-à-dire pour $\theta = -\arctan(1/2)$. Il traverse le pli $A = \pi/2$ en
-$r_\perp = \pi/(6\cos\theta) \le r_{\max}$, avec égalité seulement pour les
-deux directions extrêmes. Les angles $B$ et~$C$ restant dans $[0,\pi/2]$, on
-a
+avec $\theta \in [-\arctan 2,\ \pi/4]$~; les valeurs extrêmes correspondent
+aux droites $A = C$ et $A = B$, et chaque coupe s'arrête au pli $A = \pi/2$,
+atteint en $r = r_\perp$. Le long de la coupe,
 \[
 \pi(\lambda + 1)\,\mathcal{S} =
-\begin{cases}
 2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
   \sin\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
-  \sin\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
-& \text{si } 0 \le r \le r_\perp,\\[4pt]
-2 \sin\bigl(\tfrac{\pi}{3} + r\cos\theta\bigr)
-  \cos\bigl(\tfrac{\pi}{3} + r\sin\theta\bigr)
-  \cos\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr)
-& \text{si } r_\perp \le r \le r_{\max}.
-\end{cases}
-\] Au voisinage du triangle équilatéral,
+  \sin\bigl(\tfrac{\pi}{3} - r(\cos\theta + \sin\theta)\bigr),
+\]
+et, au voisinage du triangle équilatéral,
 \[
 \pi(\lambda + 1)\,\mathcal{S}
 = \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3)~:
@@ -627,27 +629,69 @@ négatif dans toutes les directions (figure~\ref{fig:S-rays-equilateral}).
   \fbox{\parbox{0.6\textwidth}{\centering\small
     Figure \texttt{fig\_S\_rays\_equilateral.pdf} non encore générée.}}%
 }
-\caption{Sections de $\pi(\lambda + 1)\,\mathcal{S}$ le long des rayons issus du triangle équilatéral, pour $\theta = -\arctan 2$, $-\arctan(1/2)$, $0$, $\pi/4$, en fonction de~$r \in [0, r_{\max}]$. Le point sur chaque courbe marque la traversée du pli, en $r_\perp$~; la droite horizontale pointillée est le maximum $3\sqrt3/4$. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_equilateral.ipynb}{ouvrir dans Colab}.}
+\caption{Sections de $\pi(\lambda + 1)\,\mathcal{S}$ dans les triangles aigus, le long des plans verticaux passant par le triangle équilatéral, pour $\theta = -\arctan 2$, $-\arctan(1/2)$, $0$, $\pi/4$, en fonction de~$r \in [0, r_\perp]$, jusqu'au pli $A = \pi/2$. La droite horizontale pointillée est le maximum $3\sqrt3/4$. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_equilateral.ipynb}{ouvrir dans Colab}.}
 \label{fig:S-rays-equilateral}
 \end{figure}
 
-
-\paragraph{Rayons issus de l'origine.}
-Les rayons issus du point $(A,B) = (0,0)$, qui correspond au triangle
-dégénéré $(0, 0, \pi)$, sont formés des triangles $(A,\ tA,\ \pi - (1 + t)A)$
-de rapport $B/A = t$ fixé. Dans le domaine d'étude, $t \in [0,1]$ et
-$\pi/(2 + t) \le A \le \pi/(1 + t)$, et
+\paragraph{Faisceau des triangles obtus, autour de $(2\pi/3, \pi/6)$.}
+Les triangles obtus du domaine d'étude ($A \ge \pi/2$) forment le triangle de
+sommets $(\pi/2, 0)$, $(\pi, 0)$ et $(\pi/2, \pi/2)$. On les parcourt par les
+plans verticaux qui contiennent l'axe vertical passant par le triangle
+$(2\pi/3, \pi/6, \pi/6)$, l'autre maximum~:
+\[
+A = \tfrac{2\pi}{3} + r\cos\theta, \qquad
+B = \tfrac{\pi}{6} + r\sin\theta, \qquad
+C = \tfrac{\pi}{6} - r(\cos\theta + \sin\theta),
+\qquad 0 \le r \le r_{\max} .
+\]
+Ce point est intérieur à la zone obtuse~: $\theta$ décrit un tour complet,
+et la coupe s'arrête au premier bord rencontré, le pli $A = \pi/2$, le côté
+$B = 0$ ou le côté $C = 0$, soit
+\[
+r_{\max} = \frac{\pi}{6\max\bigl(-\cos\theta,\ -\sin\theta,\ \cos\theta + \sin\theta\bigr)} .
+\]
+Le long de la coupe,
 \[
 \pi(\lambda + 1)\,\mathcal{S} =
-\begin{cases}
-2 \sin A \,\sin(tA) \,\sin\bigl((1 + t)A\bigr) & \text{si } A \le \pi/2,\\[2pt]
--2 \sin A \,\cos(tA) \,\cos\bigl((1 + t)A\bigr) & \text{si } A \ge \pi/2.
-\end{cases}
+2 \sin\bigl(\tfrac{2\pi}{3} + r\cos\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{6} + r\sin\theta\bigr)
+  \cos\bigl(\tfrac{\pi}{6} - r(\cos\theta + \sin\theta)\bigr),
 \]
-L'échange des noms $A$ et~$C$ envoie le triangle $(A,\ tA,\ \pi - (1 + t)A)$
-sur le triangle $(\pi - u,\ tA,\ A)$ avec $u = (1 + t)A$, qui est sur le
-rayon de rapport $B/C = t$ issu du sommet $A = \pi$~; comme $\mathcal{S}$ ne
-dépend pas de l'ordre des angles, les deux triangles ont la même valeur.
+et le développement au voisinage du centre est le même que pour le faisceau
+des triangles aigus~:
+\[
+\pi(\lambda + 1)\,\mathcal{S}
+= \frac{3\sqrt3}{4} - \frac{\sqrt3}{2}\,(2 + \sin 2\theta)\, r^2 + O(r^3)
+\]
+(figure~\ref{fig:S-rays-obtuse}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_S_rays_obtuse.pdf}{%
+  \includegraphics[width=0.7\textwidth]{fig_S_rays_obtuse.pdf}%
+}{%
+  \fbox{\parbox{0.6\textwidth}{\centering\small
+    Figure \texttt{fig\_S\_rays\_obtuse.pdf} non encore générée.}}%
+}
+\caption{Sections de $\pi(\lambda + 1)\,\mathcal{S}$ dans les triangles obtus, le long des plans verticaux passant par le triangle $(2\pi/3, \pi/6, \pi/6)$, pour $\theta = 0$, $\pi/4$, $3\pi/4$, $5\pi/4$, en fonction de~$r \in [0, r_{\max}]$. La droite horizontale pointillée est le maximum $3\sqrt3/4$. La valeur de~$\lambda$ n'intervient pas. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/2-circle-construction/notebooks/fig_S_rays_obtuse.ipynb}{ouvrir dans Colab}.}
+\label{fig:S-rays-obtuse}
+\end{figure}
+
+\paragraph{Lien entre les deux faisceaux.}
+Dans les coordonnées $(A,B)$, l'application~$\Phi$ de la sous-section~2.2
+s'écrit $(A,B) \mapsto (\pi - A,\ A + B - \pi/2)$. Elle est affine, envoie le
+triangle équilatéral sur $(2\pi/3, \pi/6)$, et chaque droite passant par
+l'un sur une droite passant par l'autre, en conservant~$\mathcal{S}$. La
+coupe aiguë d'angle~$\theta$ est ainsi envoyée sur la coupe obtuse de
+direction $(-\cos\theta,\ \cos\theta + \sin\theta)$, parcourue avec
+$r' = \rho(\theta)\, r$, où
+$\rho(\theta) = \sqrt{1 + \cos^2\theta + \sin 2\theta}$~; les deux coupes ont
+le même profil. Ces images remplissent le triangle de sommets $(2\pi/3, \pi/6)$,
+$(\pi/2, 0)$ et $(\pi/2, \pi/2)$, c'est-à-dire les directions
+$\theta' \in [\pi - \arctan 2,\ 5\pi/4]$ du faisceau obtus. Les autres coupes
+obtuses traversent les triangles obtus pour lesquels $A - C > \pi/2$ ou
+$A - B > \pi/2$, qui n'ont pas de correspondant aigu dans le domaine d'étude
+(sous-section~2.2).
 
 \subsection{Points critiques et maxima locaux}
 
